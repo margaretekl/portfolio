@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <!-- Fonte Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<!-- Cabeçalho -->
+  <header class="header">
+    <div class="logo">Portfolio</div>
+    <nav class="menu">
+      <a href="#Projetos">Projetos</a>
+      <a href="#Habilidades">Habilidades</a>
+      <a href="#Contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Seção inicial -->
+  <main class="container">
+    <section class="info">
+      <div class="avatar"></div>
+      <h1>Designer &<br>Criativo</h1>
+      <p>Transformando ideias em experiências visuais únicas. Especializado em design minimalista, identidade visual e interfaces digitais.</p>
+      <button class="btn">Ver Projetos</button>
+    </section>
+
+    <section class="image-section">
+      <img src="photo-topo.jpg">
+    </section>
+  </main>
+
+  <!-- Projetos -->
+  <section class="projects">
+    <h2 id="Projetos">Projetos Selecionados</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="projeto1.jpg">
+        <span class="category">Branding</span>
+        <h3>Arquitetura</h3>
+      </div>
+      <div class="project-card">
+        <img src="projeto2.jpg">
+        <span class="category">Arte Digital</span>
+        <h3>Design Abstrato</h3>
+      </div>
+      <div class="project-card">
+        <img src="projeto3.jpg">
+        <span class="category">Fotografia</span>
+        <h3>Workspace Minimal</h3>
+      </div>
+      <div class="project-grid">
+        <div class="project-card">
+          <img src="projeto1.jpg">
+          <span class="category">Branding</span>
+          <h3>Arquitetura</h3>
+        </div>
+        <div class="project-card">
+          <img src="projeto2.jpg">
+          <span class="category">Arte Digital</span>
+          <h3>Design Abstrato</h3>
+        </div>
+        <div class="project-card">
+          <img src="projeto3.jpg">
+          <span class="category">Fotografia</span>
+          <h3>Workspace Minimal</h3>
+        </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section class="skills">
+    <h2 id="Habilidades">Habilidades</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Design Gráfico</h3>
+        <p>Criação de identidades visuais, materiais impressos e digitais com foco em estética e funcionalidade.</p>
+      </div>
+      <div class="skill-card">
+        <h3>UI/UX</h3>
+        <p>Desenvolvimento de interfaces intuitivas e experiências digitais centradas no usuário.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Fotografia</h3>
+        <p>Produção de imagens criativas para projetos visuais e campanhas publicitárias.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contact">
+    <h2 id="Contato">Vamos Trabalhar Juntos</h2>
+    <p>Interessado em colaborar ou tem um projeto em mente? Adoraria ouvir sobre suas ideias.</p>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>contato@portfolio.com</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">📞</span>
+          <div>
+            <strong>Telefone</strong>
+            <p>+55 11 99999-9999</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="icon">📍</span>
+          <div>
+            <strong>Localização</strong>
+            <p>São Paulo, Brasil</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Seu nome" name="nome">
+          <input type="email" placeholder="seu@email.com" name="email">
+        </div>
+        <input type="text" placeholder="Sobre o que você quer falar?" name="assunto">
+        <textarea placeholder="Conte-me sobre seu projeto..." name="mensagem"></textarea>
+        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+      </form>
+    </div>
+  </section>
+  <footer class="footer">
+      <h2>© 2025 Portfolio. Todos os direitos reservados.</h2></footer>
+</body>
+</html>

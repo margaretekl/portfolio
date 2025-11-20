@@ -1,0 +1,391 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html{
+  margin: 0 auto;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #111;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header .menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.header .menu a:hover {
+  color: #000;
+}
+
+/* Seção inicial */
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centraliza horizontalmente */
+  gap: 40px; /* Espaço fixo entre texto e imagem */
+  padding: 40px;
+  max-width: 1200px; /* Limita largura total */
+  margin: 0 auto; /* Centraliza na página */
+}
+
+.info {
+  flex: 1; /* Ocupa espaço proporcional */
+  max-width: 500px;
+}
+
+
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #000;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.info h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+
+.image-section img {
+  width: 350px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .project-grid,
+  .skills-grid,
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card,
+  .skill-card,
+  .contact-form {
+    width: 90%;
+    max-width: 400px;
+  }
+}
+
+
+/* Projetos */
+
+
+.project-grid {
+  display: flex;
+  justify-content: center; /* Centraliza os cards */
+  gap: 30px; /* Espaço entre eles */
+  flex-wrap: wrap;
+  max-width: 1200px; /* Limita largura total */
+  margin: 0 auto; /* Centraliza na página */
+}
+
+.projects {
+  padding: 60px 40px;
+  text-align: center; /* Centraliza o título */
+}
+
+.projects h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+
+.project-grid {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+.category {
+  font-size: 14px;
+  color: #777;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Habilidades */
+
+.skills {
+  padding: 60px 40px;
+  margin-top: 40px;
+  background-color: #f9f9f9;
+  text-align: center; /* Centraliza o título */
+}
+
+.skills h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: flex;
+  justify-content: center; /* Centraliza os cards */
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1200px; /* Limita largura total */
+  margin: 0 auto; /* Centraliza na página */
+}
+
+.skill-card {
+  flex: 1 1 300px; /* Tamanho consistente */
+  max-width: 350px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.skill-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.skill-card p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Contato */
+
+.contact {
+  padding: 60px 40px;
+  margin-top: 40px;
+  background-color: #fff;
+}
+
+.contact h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center; /* Centraliza título */
+}
+
+.contact p {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center; /* Centraliza os blocos */
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Informações de contato */
+.contact-info {
+  flex: 1;
+  max-width: 350px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 18px;
+  margin-right: 15px;
+}
+
+/* Formulário */
+.contact-form {
+  flex: 1;
+  max-width: 500px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  height: 100px;
+  resize: none;
+  margin-bottom: 15px;
+}
+
+.btn-submit {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #333;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info,
+  .contact-form {
+    max-width: 100%;
+  }
+}
+
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 20px 40px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+
+.footer-content p {
+  font-size: 14px;
+}
+
+.footer-menu a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.footer-menu a:hover {
+  text-decoration: underline;
+}
+
+.footer h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center; /* Centraliza título */
+}
+/* Responsividade */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-menu a {
+    margin: 0 10px;
+  }
+}
